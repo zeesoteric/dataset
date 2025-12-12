@@ -1,0 +1,8 @@
+Patient_ID,Name,Age,Gender,Department,Doctor_Name,Diagnosis,Treatment_Cost
+P001,John Smith,45,Male,Cardiology,Dr. Emily Rose,Hypertension,1200
+P002,Mary Johnson,32,Female,Neurology,Dr. Alan White,Migraine,900
+P003,Ahmed Khan,50,Male,Orthopedics,Dr. Sarah Lee,Fracture,1500
+P004,Zoe Williams,28,Female,Gynecology,Dr. Lisa Chen,Pregnancy Checkup,700
+P005,David Brown,60,Male,Cardiology,Dr. Emily Rose,Heart Disease,2000
+P006,Sara Ahmed,40,Female,Dermatology,Dr. Mark Davis,Skin Allergy,400
+P007,Ali Raza,35,Male,ENT,Dr. John Kim,Ear Infection,300
